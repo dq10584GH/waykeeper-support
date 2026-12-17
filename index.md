@@ -2,6 +2,8 @@
 
 **Your urban survival companion**
 
+[Check what’s missing from your go bag](./kit-check/) · Make a restock list or print a free worksheet.
+
 ---
 
 ## 👋 Need Help?

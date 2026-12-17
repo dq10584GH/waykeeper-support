@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Go bag checklist and restock calculator for iPhone | Waykeeper</title>
+  <meta name="description" content="Count what’s left in your go bag, make a shopping list and print a free restock sheet. Track supplies and expiration dates on your iPhone with Waykeeper.">
+  <meta name="apple-itunes-app" content="app-id=6761315737">
+  <meta name="theme-color" content="#faf7ee">
+  <meta property="og:title" content="What’s missing from your go bag?">
+  <meta property="og:description" content="Make a quick restock list with Waykeeper. Free to use, with a printable copy for your kit.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dq10584gh.github.io/waykeeper-support/kit-check/assets/go-bag.jpg">
+  <link rel="icon" href="assets/app.png">
+  <link rel="stylesheet" href="kit.css">
+  <script src="kit.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7h-3M6 14h12v7H6zM17 11h1"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M8 6V5a4 4 0 0 1 8 0v1M4 21 5 6h14l1 15zM9 11l2 2 4-4"/></symbol>
+</svg>
+<header class="wrap">
+  <div class="wordmark"><img alt="" width="43" height="43" src="assets/app.png">Waykeeper</div>
+  <nav aria-label="Quick links">
+    <a class="top-pdf" href="pdf/waykeeper-go-bag.pdf"><svg aria-hidden="true"><use href="#print"/></svg>Printable sheet</a>
+    <a class="store" href="https://apps.apple.com/app/id6761315737">Get the app <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="title">
+    <div>
+      <div class="kicker">Free kit check</div>
+      <h1 id="title">What’s missing<br>from your <em>go bag?</em></h1>
+      <p>Eight batteries packed. Two left. Change the counts below to see what to pick up on your next trip.</p>
+    </div>
+    <figure><img src="assets/go-bag.jpg" width="800" height="600" alt="An open canvas go bag with a water bottle, a flashlight, a map and a compass."></figure>
+  </section>
+  <div class="wrap tool">
+    <section class="editor" aria-labelledby="inventory">
+      <div class="editor-head">
+        <h2 id="inventory">In your bag</h2>
+        <button type="button" class="minor" id="reset" hidden>Reset example</button>
+      </div>
+      <p id="instructions">Edit any item. Set a target, then enter how many you have.</p>
+      <noscript><p>Turn on JavaScript to use the calculator, or fill out the printable sheet below.</p></noscript>
+      <div id="calculator" hidden>
+        <div class="labels line" aria-hidden="true"><span>Item</span><span>Target</span><span>Have</span><span>Buy</span></div>
+        <div id="items" aria-describedby="instructions"></div>
+        <button id="add" type="button"><svg aria-hidden="true"><use href="#plus"/></svg>Add item</button>
+        <p id="notice" role="status"></p>
+      </div>
+      <a class="sheet" href="pdf/waykeeper-go-bag.pdf"><svg aria-hidden="true"><use href="#print"/></svg>Get the blank worksheet <span>PDF</span></a>
+    </section>
+    <aside class="result" aria-labelledby="yourlist">
+      <div class="kicker"><svg aria-hidden="true"><use href="#bag"/></svg>Restock list</div>
+      <h2 id="yourlist">What to buy</h2>
+      <div aria-live="polite" aria-atomic="true"><ul id="list"></ul><p id="state"></p></div>
+      <button type="button" id="clipboard" disabled><svg aria-hidden="true"><use href="#copy"/></svg>Copy shopping list</button>
+      <p class="feedback" id="copied" role="status"></p>
+      <textarea readonly hidden id="manual" aria-label="Shopping list to copy"></textarea>
+      <p class="data-note">Your entries stay on this page. Copy your list before you leave.</p>
+    </aside>
+  </div>
+  <section class="sell wrap" aria-labelledby="why">
+    <div>
+      <div class="kicker">Waykeeper for iPhone</div>
+      <h2 id="why">Keep a running list.</h2>
+      <p>In Waykeeper, open <strong>Kit → Supplies</strong>. Set a minimum for each item. Update the count as you use it, and your restock list changes with it. Add dates to see what expires soon.</p>
+      <p><strong>Track 5 items free.</strong> Pro lets you track your whole kit and print a PDF of your supplies.</p>
+      <a class="store" href="https://apps.apple.com/app/id6761315737">Get Waykeeper on the App Store <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <small>iOS 26 or later · Free with in-app purchases</small>
+    </div>
+    <figure class="proof">
+      <img src="assets/restock.jpg" width="502" height="1090" loading="lazy" alt="Waykeeper’s Restock List flags granola bars expiring in nine days and a shortage of six AA batteries.">
+      <figcaption>Waykeeper on iPhone · Example kit</figcaption>
+    </figure>
+  </section>
+</main>
+<footer class="wrap">
+  <span>Waykeeper</span><a href="https://dq10584gh.github.io/waykeeper-support/">Support</a><a href="https://dq10584gh.github.io/waykeeper-privacy/">Privacy</a><a href="https://www.tiktok.com/@waykeeperapp">TikTok</a>
+</footer>
+<template id="item">
+  <div class="line row">
+    <input type="text" class="name" placeholder="Item name" maxlength="48" autocomplete="off">
+    <input class="goal" inputmode="numeric" type="text" pattern="[0-9]{1,4}" autocomplete="off">
+    <input class="count" inputmode="numeric" type="text" pattern="[0-9]{1,4}" autocomplete="off">
+    <output></output>
+    <button class="remove" type="button"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+</template>
+</body>
+</html>
