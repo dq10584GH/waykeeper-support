@@ -107,3 +107,43 @@ footer span{margin-right:auto;font-weight:700}
  body{background:white;color:black}.wrap{width:100%}header,footer,.sell,.hero,.editor,#clipboard,.feedback,.data-note,#manual{display:none!important}
  .tool,.result{display:block;box-shadow:none;background:none;color:black;overflow:visible}.result li b,.result .kicker{color:black}.result li{border-bottom:1px solid #999}
 }
+/* Both platforms should stay one tap away on small screens. */
+header nav,.destinations{display:flex;align-items:center;gap:10px}
+header nav .top-pdf{margin-right:15px}
+header a.store,.destinations a.store{min-height:44px;padding:13px 19px}
+header a.store:last-child,.destinations .store:last-child{background:var(--rust)}
+header a.store:last-child:hover,.destinations .store:last-child:hover{background:#81350e}
+.destinations{flex-wrap:wrap;row-gap:2px}
+.sell details{margin-top:18px;font-size:16px;max-width:515px}
+summary{cursor:pointer;font-weight:700;color:var(--green);padding:9px 0}
+.sell details p{font-size:15px;margin:7px 0}
+.challenge{border-top:1px solid var(--line);padding:38px 3.2% 45px;display:grid;align-items:center;grid-template-columns:1.6fr 1fr;gap:6%}
+.challenge h2{margin:11px 0 14px;font-size:clamp(30px,3vw,42px)}
+.challenge p{max-width:610px}
+.class-links{padding:16px 23px 21px;background:var(--light);border-radius:14px}
+.class-links a,.class-links button{display:flex;font-size:16px;color:var(--green);min-height:46px;font-weight:650;text-align:left}
+.class-links button:hover{text-decoration:underline;text-underline-offset:4px}
+.class-links small{margin:4px 0}
+#link-fallback{text-align:left;padding:7px;margin-top:6px}
+footer{flex-wrap:wrap;row-gap:14px}
+@media(max-width:900px){.challenge{padding-inline:0;gap:3%}.class-links{padding:14px 18px}}
+@media(max-width:770px){header a.store{font-size:14px;padding:10px 15px}.challenge{grid-template-columns:1fr;gap:18px}.sell details{max-width:none}}
+@media(max-width:570px){
+ header{height:auto;flex-wrap:wrap;gap:10px;padding:14px 0}
+ header nav{gap:7px}
+ header a.store{padding:10px;gap:4px;font-size:13px}
+ header a.store svg{width:14px}
+ .sell .destinations{display:grid;grid-template-columns:1fr 1fr}
+ .destinations a.store{font-size:14px;padding:12px 6px;gap:6px}
+ footer span{width:100%}
+ .challenge{padding:28px 0;font-size:16px}
+}
+@media(max-width:410px){
+ header nav{display:grid;width:100%;grid-template-columns:1fr 1fr}
+ header a.store{font-size:14px;gap:7px}
+ header{padding:12px 0}
+ .hero figure{width:29%;top:20px}
+ .hero p{padding-top:8px}
+ .destinations a.store{font-size:13px;gap:4px}
+}
+@media print{.challenge{display:none}}

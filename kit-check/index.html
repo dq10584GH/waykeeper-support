@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Go bag checklist and restock calculator for iPhone | Waykeeper</title>
-  <meta name="description" content="Count what’s left in your go bag, make a shopping list and print a free restock sheet. Track supplies and expiration dates on your iPhone with Waykeeper.">
+  <title>Go bag checklist and restock calculator | Waykeeper</title>
+  <meta name="description" content="Count what’s left in your go bag, make a shopping list and print a free restock sheet. Track supplies and expiration dates on iPhone or Android with Waykeeper.">
   <meta name="apple-itunes-app" content="app-id=6761315737">
+  <link rel="canonical" href="https://dq10584gh.github.io/waykeeper-support/kit-check/">
+  <meta property="og:url" content="https://dq10584gh.github.io/waykeeper-support/kit-check/">
   <meta name="theme-color" content="#faf7ee">
   <meta property="og:title" content="What’s missing from your go bag?">
   <meta property="og:description" content="Make a quick restock list with Waykeeper. Free to use, with a printable copy for your kit.">
@@ -14,6 +16,7 @@
   <link rel="icon" href="assets/app.png">
   <link rel="stylesheet" href="kit.css">
   <script src="kit.js" defer></script>
+  <script src="share.js" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -28,7 +31,8 @@
   <div class="wordmark"><img alt="" width="43" height="43" src="assets/app.png">Waykeeper</div>
   <nav aria-label="Quick links">
     <a class="top-pdf" href="pdf/waykeeper-go-bag.pdf"><svg aria-hidden="true"><use href="#print"/></svg>Printable sheet</a>
-    <a class="store" href="https://apps.apple.com/app/apple-store/id6761315737?pt=128713693&amp;ct=WKKitCheck&amp;mt=8">Get the app <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="store" href="https://apps.apple.com/app/apple-store/id6761315737?pt=128713693&amp;ct=WKKitCheck&amp;mt=8" aria-label="Get Waykeeper on the App Store">App Store <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.dqapps.waykeeper&amp;referrer=utm_source%3Dwaykeeper%26utm_campaign%3Dkit_check" aria-label="Get Waykeeper on Google Play in the US">Google Play <svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </nav>
 </header>
 <main>
@@ -36,7 +40,7 @@
     <div>
       <div class="kicker">Free kit check</div>
       <h1 id="title">What’s missing<br>from your <em>go bag?</em></h1>
-      <p>Eight batteries packed. Two left. Change the counts below to see what to pick up on your next trip.</p>
+      <p>You packed eight batteries. Two are left. Find four in another bag? Put them back and change Have to 6.</p>
     </div>
     <figure><img src="assets/go-bag.jpg" width="800" height="600" alt="An open canvas go bag with a water bottle, a flashlight, a map and a compass."></figure>
   </section>
@@ -68,21 +72,41 @@
   </div>
   <section class="sell wrap" aria-labelledby="why">
     <div>
-      <div class="kicker">Waykeeper for iPhone</div>
+      <div class="kicker">Waykeeper for iPhone and Android</div>
       <h2 id="why">Keep a running list.</h2>
-      <p>In Waykeeper, open <strong>Kit → Supplies</strong>. Set a minimum for each item. Update the count as you use it, and your restock list changes with it. Add dates to see what expires soon.</p>
-      <p><strong>Track 5 items free.</strong> Pro lets you track your whole kit and print a PDF of your supplies.</p>
-      <a class="store" href="https://apps.apple.com/app/apple-store/id6761315737?pt=128713693&amp;ct=WKKitCheck&amp;mt=8">Get Waykeeper on the App Store <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <small>iOS 26 or later · Free with in-app purchases</small>
+      <p>Open <strong>Kit → Supplies</strong> in Waykeeper. Enter your own counts and set a minimum. Update a quantity and the restock list changes with it. The numbers on this page don’t transfer to the app.</p>
+      <p><strong>Track 5 items free.</strong> Pro lets you add more and export your list as a PDF.</p>
+      <div class="destinations"><a class="store" href="https://apps.apple.com/app/apple-store/id6761315737?pt=128713693&amp;ct=WKKitCheck&amp;mt=8" aria-label="Get Waykeeper on the App Store">App Store <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.dqapps.waykeeper&amp;referrer=utm_source%3Dwaykeeper%26utm_campaign%3Dkit_check" aria-label="Get Waykeeper on Google Play in the US">Google Play <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <small>iOS 26+ · 64-bit Android 8+ in the US · In-app purchases</small>
+      <details>
+        <summary>Try the battery example on your phone</summary>
+        <p><strong>iPhone</strong> · Tap + in Supplies. Enter AA batteries, set Amount to 2 and turn on Set Minimum Stock Level. Choose 8, save and tap the cart.</p>
+        <p><strong>Android</strong> · Tap Add supply. Enter AA batteries. Set Quantity to 2, Unit to batteries and Restock below to 8. Tap Save supply and turn on Restock list only.</p>
+        <p>Leave the expiration date blank for this example. Edit the quantity to 6 after you put four back. The shortage drops from six to two.</p>
+      </details>
     </div>
     <figure class="proof">
       <img src="assets/restock.jpg" width="502" height="1090" loading="lazy" alt="Waykeeper’s Restock List flags granola bars expiring in nine days and a shortage of six AA batteries.">
       <figcaption>Waykeeper on iPhone · Example kit</figcaption>
     </figure>
   </section>
+  <section class="challenge wrap" aria-labelledby="exercise">
+    <div>
+      <div class="kicker">For families and groups</div>
+      <h2 id="exercise">The five-item kit check</h2>
+      <p>Pick five things people borrow from the same bag. One person counts what’s left. The other looks for what went missing. See how much you can cross off the shopping list.</p>
+    </div>
+    <div class="class-links">
+      <a href="pdf/waykeeper-five-item-check.pdf"><svg aria-hidden="true"><use href="#print"/></svg>Get the activity sheet (PDF)</a>
+      <button id="copy-link" hidden type="button"><svg aria-hidden="true"><use href="#copy"/></svg>Copy calculator link</button>
+      <small id="link-state" role="status">This link leaves out your entries.</small>
+      <input id="link-fallback" hidden readonly aria-label="Calculator link to copy">
+    </div>
+  </section>
 </main>
 <footer class="wrap">
-  <span>Waykeeper</span><a href="https://dq10584gh.github.io/waykeeper-support/">Support</a><a href="https://dq10584gh.github.io/waykeeper-privacy/">Privacy</a><a href="https://www.tiktok.com/@waykeeperapp">TikTok</a>
+  <span>Waykeeper</span><a href="https://dq10584gh.github.io/waykeeper-support/">Support</a><a href="https://dq10584gh.github.io/waykeeper-privacy/">iPhone privacy</a><a href="https://dq10584gh.github.io/waykeeper-privacy/android.html">Android privacy</a><a href="https://www.tiktok.com/@waykeeperapp">TikTok</a>
 </footer>
 <template id="item">
   <div class="line row">
